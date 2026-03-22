@@ -1,0 +1,53 @@
+body {
+    background-color:lightcyan;
+}
+
+.pTitle {
+    font-size: 8vw;
+    color:darkcyan;
+    text-align:center;
+}
+
+.pText {
+    font-size: 4vw;
+    color: #00ACC1;
+}
+
+#hiddenText {
+    font-size: 6vw;
+    color:teal;
+}
+
+
+#btn {
+    display: inline-block;
+    width: 90%;
+    max-width:fit-content;
+    padding: 10px;
+    
+    background-color:#00838F;
+    color:white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 3vw;
+    cursor: pointer;
+}
+
+.centered {
+    display: flex;
+    flex-direction: column;  /* stack elements vertically */
+    align-items: center;     /* center horizontally */
+    text-align: center;      /* center text under the image */
+}
+
+.quiz {
+    display: flex;              /* put items in one row */
+    justify-content: center;    /* center horizontally */
+    gap: 20px;                  /* space between images */
+}
+
+#hiddenAns {
+    font-size: 10vw;
+    color:crimson;
+    text-align:center;
+}

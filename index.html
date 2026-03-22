@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>Invitation to Angel</title>
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" type="text/css" href="invitation.css" />
+        
+        <script type="text/javascript" src="invitation.js"></script>
+    </head>
+
+    <body>
+        <p class="pTitle">Invitation to Bebita's Tour</p>
+
+        <p class="pText">I hereby extend my invitation to Mr.Bebito to join me in July for a 2-week trip to</p>
+        <br />
+        <div class="centered">
+            <img id="drumroll" height="300" onClick="reveal" src="https://media.tenor.com/FAPoWRF79ywAAAAM/drum-role-rolls.gif" />
+            <p id="hiddenText"></p>
+            <br /> <br />
+            <button id="btn" onClick="revealAndHide()">Click to find out</button>
+        </div>
+
+        <div class="centered">
+            <p class="pText">Next is a small test to see if you are fit</p>
+            <br /> <br />
+            <p class="pText">Choose your favorite flag</p>
+            <div class="quiz">
+                <img onClick="pass()" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARMAAAC3CAMAAAAGjUrGAAAAkFBMVEXaJR3//wDZGB7pfxLZIB3YAB7++ADZHR7//ADZFh7ZAB3ytwzpjRT+9gD2zAn++gDbKxzmeRX75QHePBr98gPiZBjupBDeQhrcNBzfThrpgxL64Qf52gbvqxDkdBf41AbtlQ/iVBf0wwvxsgz77AfqiRLgUxnlbRXkXhXxvA7tnhD0xwvrlhHkYRXhTxj30Ahp1qubAAAEq0lEQVR4nO3da3eCOBAGYIKDMYIXRASteKVe2/X//7tVWlQQLLicRcL7fO3lwJxMSIaJKgoAAAAAAAAAAAAAAAAAAAAAAAAA3LhlX8DbIcd0qOyLeDPcntu87It4M9xgBmISQe6KrVwkzz0aN1lnjJjcExPG2ESUfRlvReueY9LVyr6Mt6KyC7Xsy3gnohHEpIHkuWmfgpic2mVfyPsgaxjEZGjhyRMSn70gJr1PJE9IdNmPLmLyi5YfvzH5WCJ5fgij+RuTpoGB8qOvs5DeL/ti3gNtpteYTDdIngs+YTcTFAwu+uu7mKyRPMql6ji4i8kAFcgzvmX3tkgeRdHWkZisUTA47/9akZgw7AMVvouGhO2QPJoei4mO5On7sZj4ZV9R6dRtJxaTzrbuJUixZ3H7mu8DyZk+xGRa82qbaAwfYjJs1Dt5yHsICWNerccJOd2EmHRrvefhs2ZCTJqzWi/bDgkhYexQ9mWViKx5YkzmNX7y8GViSOTc85CaibZIiclCy/YPKjScaNmYNDIw43udkG9m+fNJo0qvg1yvl3K3RWqtqzTvEJmPa/aiTRtUoZCcqZukFWqR9E3lJmKuGK2/b+x1i37lQnImNsmrjyLMl6JaeRNSXS9eMCpGZ21VdutM6mTw9x3m5n/yag6SH2K3KjwkR7vihTjuHopdqvQObhUn1wjSrl1IRRjstCrnTYjTqqiptnlUKju5RpFiFDPV+l+KDIMkQGQn1RjzOtnyhES5TLVpZYHsRtWfXKNI+04rDGTj21JMrlHqeP/6U7m1GksyuUZx9+vVoTL8siTLmxBx+7Vd4dSuWKUkD9VZ/x2BB7ojZd6EqG3mXaoMGhUtC2Qn/jnmCkl3V/EdXxZc8R57CdIMvb7UeRMiJXMBe2pKtXJ9gpR4X18avS4hUWiZeZxU6aXWfxI5iPFcbY5p9LO/+vFqckwjehDjuboc0+B25pAwVpMPinnoJn+mJp3m7aQetjS9WhzTSG1OSrasQ/Jo+bbGtTjjRPkKS34NHjyqme9lT2cm/yZQ5HnqXOjS1wrIytvUJf8xDdVMKZ4M9bQfmLInj5qy1xkslbR37Z7kMSHnlHTbvX2bK7ytJ67mTpLvefgs6akzMH4aj5LbmjqyH9NIOohxvG70+HdSW5PcxzTISkidhXMbB9wyEpJH6g/HpM3DDfvbSMMecfsxf6T+oBgRT53W3oovyYSrx9+1H2RetmmxMTBIajwiZRH/NYn3gWRF73VuJ7/2FPG2JomXsiLSrNTynLScEI4XadaX+CPKtPuVqv/sqAnR7L6k8CFt8vDd3YKt+zC5Rgn3eBsqHWmrbWJ0vcuhJ/66S2qPrkOlNZI1efrXBdvUzNJ4xGfXtqaTpO++bqsxfZwtFfi1rWnwLWfyXBdsmQZJgCj8oDI5l21kBfu71nyc5/aEcwomITm/EIDbfjC55uzq5O7oUoDzpXxJSkYwuSp57+23rcmQcZy4+3MGvNTVqTo6Y3sJv5+Hxs3mq+dfuWJ0ehJ+m4Y6+UjZ8WUhdtOJfKVqbqbu+LJQLVPKSbbEvwYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAID/wb8V1zyo7eS2wAAAAABJRU5ErkJggg==" />
+                <img onClick="fail()" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATUAAACjCAMAAADciXncAAAAKlBMVEX/FgMAKaT/////AAAAEZ/8jIn/jImqr9Grr88AK6T8//8AEaAAE56psND/pStVAAABF0lEQVR4nO3dwXECAQwEQdmAOTjIP13HoPHDRVV3CPOXdgYAAAAAAAAAAIA/urA3N/bmyd58s6daoVqhWqFaoVqhWqFaoVqhWqFaoVqhWqFaoVqhWqFaoVqhWqFaoVoxB1vv91zZOl/zxdpDtUC1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrXi4RZ573zNnbXDj4VCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVCtUK1QrVifli72UUu/nvMGgAAAAAAAAAA4PP9Alxg4P7AQJm1AAAAAElFTkSuQmCC" />
+            </div>
+            <p id="hiddenAns"></p>
+        </div>
+    </body>
+</html>
